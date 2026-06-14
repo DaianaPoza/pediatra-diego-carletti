@@ -21,6 +21,11 @@ const icons = {
       <circle cx="17.5" cy="6.5" r=".75" className="fill" />
     </svg>
   ),
+  arrowUpRight: (
+    <svg viewBox="0 0 24 24" aria-hidden="true">
+      <path d="M7 17 17 7M8 7h9v9" />
+    </svg>
+  ),
   location: (
     <svg viewBox="0 0 24 24" aria-hidden="true">
       <path d="M20 10c0 5-8 11-8 11S4 15 4 10a8 8 0 1 1 16 0Z" />
@@ -79,7 +84,7 @@ function ContactItem({ icon, eyebrow, title, detail, href, label }) {
       </span>
       <span className="contact-arrow" aria-hidden="true">
         <span>Ver</span>
-        ↗
+        {icons.arrowUpRight}
       </span>
     </a>
   )
